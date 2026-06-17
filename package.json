@@ -1,0 +1,20 @@
+{
+  "name": "product-management-system",
+  "version": "1.0.0",
+  "description": "商品信息管理系统 - 统一版本管理",
+  "private": true,
+  "scripts": {
+    "version:check": "node scripts/version-manager.js version",
+    "version:bump:patch": "node scripts/version-manager.js bump patch",
+    "version:bump:minor": "node scripts/version-manager.js bump minor",
+    "version:bump:major": "node scripts/version-manager.js bump major",
+    "version:sync": "node scripts/version-manager.js sync",
+    "version:rollback": "node scripts/version-manager.js rollback",
+    "version:history": "node scripts/version-manager.js history",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:up:build": "docker-compose up --build -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  }
+}
