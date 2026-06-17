@@ -23,6 +23,7 @@ services:
       start_period: 30s
 
   backend:
+    image: product-backend:v1.1.0
     build:
       context: ./backend
       dockerfile: Dockerfile
@@ -44,6 +45,7 @@ services:
         condition: service_healthy
 
   frontend-admin:
+    image: product-frontend-admin:v1.1.0
     build:
       context: ./frontend-admin
       dockerfile: Dockerfile
@@ -55,6 +57,7 @@ services:
       - backend
 
   frontend-user:
+    image: product-frontend-user:v1.1.0
     build:
       context: ./frontend-user
       dockerfile: Dockerfile

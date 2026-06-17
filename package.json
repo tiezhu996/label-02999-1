@@ -1,0 +1,19 @@
+{
+  "name": "jupiter-product-system",
+  "version": "1.1.0",
+  "description": "商品信息管理系统 - 统一版本管理入口",
+  "private": true,
+  "scripts": {
+    "version:current": "node scripts/version.js current",
+    "version:history": "node scripts/version.js history",
+    "version:release:patch": "node scripts/version.js release patch",
+    "version:release:minor": "node scripts/version.js release minor",
+    "version:release:major": "node scripts/version.js release major",
+    "version:rollback": "node scripts/version.js rollback",
+    "version:sync": "node scripts/version.js sync",
+    "version:help": "node scripts/version.js --help",
+    "release:patch": "node scripts/version.js release patch",
+    "release:minor": "node scripts/version.js release minor",
+    "release:major": "node scripts/version.js release major"
+  }
+}
