@@ -1,0 +1,9 @@
+{
+  "currentVersion": "1.1.0",
+  "projectName": "jupiter-product-system",
+  "services": [
+    "backend",
+    "frontend-admin",
+    "frontend-user"
+  ]
+}
