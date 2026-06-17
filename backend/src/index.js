@@ -20,8 +20,14 @@ app.use('/uploads', express.static('uploads'));
 
 app.use('/api', routes);
 
+const pjson = require('../package.json');
+
 app.get('/health', (req, res) => {
-  res.json({ status: 'ok', timestamp: new Date().toISOString() });
+  res.json({
+    status: 'ok',
+    version: process.env.APP_VERSION || pjson.version || 'unknown',
+    timestamp: new Date().toISOString()
+  });
 });
 
 app.use((err, req, res, next) => {

@@ -1,5 +1,8 @@
 FROM node:18-alpine AS builder
 
+ARG VERSION=latest
+ENV REACT_APP_VERSION=${VERSION}
+
 WORKDIR /app
 
 COPY package*.json ./
