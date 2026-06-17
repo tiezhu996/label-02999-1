@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "name": "product-management-system",
+  "services": [
+    "backend",
+    "frontend-admin",
+    "frontend-user"
+  ]
+}

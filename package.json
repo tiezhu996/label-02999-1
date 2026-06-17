@@ -1,0 +1,17 @@
+{
+  "name": "product-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "商品信息管理系统 - 统一版本管理入口",
+  "scripts": {
+    "version:status": "node scripts/version-manager.js status",
+    "version:set": "node scripts/version-manager.js set",
+    "version:bump": "node scripts/version-manager.js bump",
+    "version:bump:patch": "node scripts/version-manager.js bump patch",
+    "version:bump:minor": "node scripts/version-manager.js bump minor",
+    "version:bump:major": "node scripts/version-manager.js bump major",
+    "version:history": "node scripts/version-manager.js history",
+    "version:rollback": "node scripts/version-manager.js rollback",
+    "version:sync": "node scripts/version-manager.js sync"
+  }
+}
