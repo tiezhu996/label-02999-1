@@ -103,6 +103,9 @@ const App = () => {
           onClick={({ key }) => navigate(key)}
           style={{ marginTop: 8 }}
         />
+        <div style={{ position: 'absolute', bottom: 12, left: 0, right: 0, textAlign: 'center', color: '#475569', fontSize: 12 }}>
+          v{process.env.REACT_APP_VERSION || 'dev'}
+        </div>
       </Sider>
       <Layout>
         <Header className="layout-header">

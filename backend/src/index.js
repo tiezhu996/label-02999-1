@@ -21,7 +21,7 @@ app.use('/uploads', express.static('uploads'));
 app.use('/api', routes);
 
 app.get('/health', (req, res) => {
-  res.json({ status: 'ok', timestamp: new Date().toISOString() });
+  res.json({ status: 'ok', version: process.env.APP_VERSION || 'unknown', timestamp: new Date().toISOString() });
 });
 
 app.use((err, req, res, next) => {

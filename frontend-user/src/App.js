@@ -93,6 +93,9 @@ const App = () => {
           )}
         </Space>
       </header>
+      <div style={{ textAlign: 'center', padding: '8px 0', color: '#94a3b8', fontSize: 12 }}>
+        v{process.env.REACT_APP_VERSION || 'dev'}
+      </div>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login onLogin={setUser} />} />

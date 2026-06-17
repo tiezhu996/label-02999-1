@@ -1,0 +1,45 @@
+{
+  "current": "1.0.0",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "previous": "1.0.1",
+      "date": "2026-06-18T01:45:46",
+      "services": [
+        "backend",
+        "frontend-admin",
+        "frontend-user"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "previous": "1.0.0",
+      "date": "2026-06-18T01:45:40",
+      "services": [
+        "backend",
+        "frontend-admin",
+        "frontend-user"
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "previous": "1.0.1",
+      "date": "2026-06-18T01:45:25",
+      "services": [
+        "backend",
+        "frontend-admin",
+        "frontend-user"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "previous": "1.0.0",
+      "date": "2026-06-18T01:43:43",
+      "services": [
+        "backend",
+        "frontend-admin",
+        "frontend-user"
+      ]
+    }
+  ]
+}
