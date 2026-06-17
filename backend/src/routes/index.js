@@ -1,5 +1,21 @@
 const express = require('express');
 const router = express.Router();
+const fs = require('fs');
+const path = require('path');
+
+const pkg = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'package.json'), 'utf8'));
+
+router.get('/version', (req, res) => {
+  res.json({
+    code: 200,
+    data: {
+      version: process.env.APP_VERSION || pkg.version || 'unknown',
+      name: pkg.name || 'product-backend',
+      timestamp: new Date().toISOString()
+    },
+    message: '操作成功'
+  });
+});
 
 // 导入各模块路由
 const authRoutes = require('./auth');
